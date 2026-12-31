@@ -1,16 +1,20 @@
-## Hi there 👋
+# Hi, I'm Rushikesh Jadhav 👋
 
-<!--
-**Rushi-Jadhav-30/Rushi-Jadhav-30** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Java Backend Developer based in **Pune, India**, open to opportunities in **Europe**.
 
-Here are some ideas to get you started:
+## Tech stack
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- **Java**
+- **Spring Boot**
+- **Apache Kafka**
+- **AWS**
+
+## Focus
+
+Building backend services and APIs with Java and Spring Boot, event-driven systems with Kafka, and cloud deployments on AWS.
+
+## Featured repositories
+
+- [Feedback_Feature_Application](https://github.com/Rushi-Jadhav-30/Feedback_Feature_Application)
+- [Quarkus_Database_connection](https://github.com/Rushi-Jadhav-30/Quarkus_Database_connection)
+- [Quarkus_Demo](https://github.com/Rushi-Jadhav-30/Quarkus_Demo)
